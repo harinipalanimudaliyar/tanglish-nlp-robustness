@@ -10,7 +10,7 @@ from transformers import (
 )
 
 # 1. Load Tamil-English Sentiment Dataset (DravidianCodeMix)
-dataset = load_dataset("dravidiancodemix", "tamil_sentiment")
+dataset = load_dataset("community-datasets/tamilmixsentiment")
 MODEL_NAME = "google/muril-base-cased"
 tokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)
 
